@@ -94,6 +94,15 @@ The simplest way to add a calendar entry for an event (series) will be:
 3. pick start/end date + time
 4. pick node with event default information
 
+#### UnConference extras
+
+A special case is our own CMS UnConference. We will replace the current platform by an integrated solution. Once "Session proposal management" is enabled ...
+* users can flag this event with "I will attend"
+* users can submit a session proposal for this event
+* attendees will be listed on the event page
+* session proposals will be listed on the event page
+* users can flag sessions as interesting
+
 ### CMS portrait
 
 Two items on the wishlist (just to have it in the back of our minds):
