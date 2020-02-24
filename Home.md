@@ -13,6 +13,7 @@ Tasks that were painful in the legacy system (that we want to change):
 * different types: adding images (impossible to resize/crop images)
 * user administration: regularly check + approve registrations
 * stick to approval workflows: easy to bypass, notifications not working properly or reaction takes too long
+* too many tools (let's try to replace at least one or two)
 
 -----
 
