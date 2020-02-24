@@ -87,3 +87,9 @@ This will be the greatest change after the relaunch: Event entries are split up 
 * Event defaults: re-usable general information about the event, like scope, place, website
 * Location: re-usable address/geolocation, including a leaflet map display
 * Event date: the actual calendar entry, including the unique event title, date/time, additional specific information (like "this year's focus"), overrides for default location/web address, contact), plus some organizational information both public and internal
+
+The simplest way to add a calendar entry for an event (series) will be:
+1. create new **Event date**
+2. enter title like "FrOSCon 2021"
+3. pick start/end date + time
+4. pick node with event default information
