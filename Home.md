@@ -29,5 +29,22 @@ Session proposals and lecture descriptions can be tagged and filtered/grouped by
 
 Free tagging for blog posts, user expertise etc.
 
+## Users
+
+User profiles give information about the person's 
+* expertise
+* connection to organizations
+* open source + CMS Garden's devotion
+
+Summaries about a person can differ. Therefore we want to offer different abstract fields for different scenarios:
+* Compact display (just picture + full name)
+* Blog author
+* Speaker profile
+* internal information (contact data only accessible by CMS Garden members/own event organizers)
+
+It is important that:
+* Users have control over what personal information is public.
+* Users can document their consent according to GDPR (because we want to, not because we have to)
+* Display names are not identical to user names used for login (some people prefer to use their email address as user name, unaware that this could appear in many places). We use the module _realname_ to replace all instances of user name by a pattern like first-name.last-name.
 
 ## Content types
