@@ -119,3 +119,16 @@ The display of a CMS portrait will show a lot of referenced/referencing entities
 * news (CT article) or other "magazine" content tagged with $cms
 * $cms experts (CMS Garden member users/organizations who ticked $cms)
 * showcases tagged with $cms
+
+### Basic pages
+
+Most often handled as the simplest content type (fiew fields), this type in fact has the highest ambitions. We want to place calls to actions between content portions, we want to create visually structured layouts for very different purposes. Each page is a "landing page" for a certain purpose.
+
+We need to decide whether to work with "paragraphs" or "layout builder" or with both.
+
+Here are some requirements:
+* place content sections with different background colors/images between other content sections (calls to action, injections)
+* place figures (images, videos), form steps, polls, views listings
+* create accessible content with figures regardless of layout variety
+* create distributor pages (teasers to deep links related to the page's scope)
+* allow for individual meta tags, social sharing links
