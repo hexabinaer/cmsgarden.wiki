@@ -31,6 +31,8 @@ Free tagging for blog posts, user expertise etc.
 
 ## Users
 
+### User entity / user profiles
+
 User profiles give information about the person's 
 * expertise
 * connection to organizations
@@ -46,5 +48,21 @@ It is important that:
 * Users have control over what personal information is public.
 * Users can document their consent according to GDPR (because we want to, not because we have to)
 * Display names are not identical to user names used for login (some people prefer to use their email address as user name, unaware that this could appear in many places). We use the module _realname_ to replace all instances of user name by a pattern like first-name.last-name.
+
+### User references
+
+User are related to in many ways:
+* content authors (blog post authors)
+* co-authors (of cms portraits)
+* users connected to an organization
+* contacts (for a cms or an event)
+* speakers of a lecture/session proposal
+* flagging events (as attendees), session proposals (interested)
+
+### User profile page
+
+We can support our volunteers gain visibility/reputation by showing an appealing profile page. This shows all information written for the public. We can add to a good user experience by placing user-related lists, such as "my blog posts", "my testimonial for open source/$cms", involvement in events, ...
+
+After log in, users shall see some animating teasers about how to participate (write a blog post, get access to the chat tool,...) Therefore we are planning to show a page different from the regular profile, also containing a useful user menu.
 
 ## Content types
