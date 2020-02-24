@@ -93,3 +93,19 @@ The simplest way to add a calendar entry for an event (series) will be:
 2. enter title like "FrOSCon 2021"
 3. pick start/end date + time
 4. pick node with event default information
+
+### CMS portrait
+
+Two items on the wishlist (just to have it in the back of our minds):
+* offer a "cms decision wizard"
+* export portraits for the next edition of the printed book (or rather: track changes for all fields)
+
+Therefore we have a looot of fields (structured data) on this content type.
+
+The display of a CMS portrait will show a lot of referenced/referencing entities:
+* $cms associations (CT Organization)
+* testimonials for $cms
+* events with $cms participation
+* news (CT article) or other "magazine" content tagged with $cms
+* $cms experts (CMS Garden member users/organizations who ticked $cms)
+* showcases tagged with $cms
