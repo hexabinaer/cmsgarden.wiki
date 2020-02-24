@@ -80,3 +80,10 @@ We can support our volunteers gain visibility/reputation by showing an appealing
 After log in, users shall see some animating teasers about how to participate (write a blog post, get access to the chat tool,...) Therefore we are planning to show a page different from the regular profile, also containing a useful user menu.
 
 ## Content types
+
+### Events
+
+This will be the greatest change after the relaunch: Event entries are split up into re-usable and date-specific information:
+* Event defaults: re-usable general information about the event, like scope, place, website
+* Location: re-usable address/geolocation, including a leaflet map display
+* Event date: the actual calendar entry, including the unique event title, date/time, additional specific information (like "this year's focus"), overrides for default location/web address, contact), plus some organizational information both public and internal
