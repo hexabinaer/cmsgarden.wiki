@@ -2,6 +2,20 @@ Thank you for looking :-)
 
 Some words about the information architecture of the **CMS Garden website**:
 
+## Legacy pain points
+
+Tasks that were painful in the legacy system (that we want to change):
+
+* different types: forgetting translations
+* events: copy-paste former event descriptions, no updates
+* events: wrong addresses (looking up the postal address on the organizer's page, not re-using the visitor address from a former event node)
+* cms portrait: finding all the fields that require an update
+* different types: adding images (impossible to resize/crop images)
+* user administration: regularly check + approve registrations
+* stick to approval workflows: easy to bypass, notifications not working properly or reaction takes too long
+
+-----
+
 ## Taxonomies
 
 The setup bases largely on this major strength of Drupal. 
