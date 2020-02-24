@@ -129,6 +129,13 @@ We need to decide whether to work with "paragraphs" or "layout builder" or with 
 Here are some requirements:
 * place content sections with different background colors/images between other content sections (calls to action, injections)
 * place figures (images, videos), form steps, polls, views listings
-* create accessible content with figures regardless of layout variety
+* create accessible content with figures regardless of layout variety (headline hierarchies, accessible figures with detail links in caption)
 * create distributor pages (teasers to deep links related to the page's scope)
 * allow for individual meta tags, social sharing links
+
+Examples:
+* [Home page](https://www.cms-garden.org/en/)
+* [About the Garden](https://www.cms-garden.org/en/about)
+* [Membership](https://www.cms-garden.org/en/tagged/download-category/membership) - application form should be integratable
+* [Projects](https://www.cms-garden.org/en/about/projects)
+* [The Award](https://www.cms-garden.org/en/form/award) - including a web form
