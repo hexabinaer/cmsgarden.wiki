@@ -26,6 +26,8 @@ Tasks that were painful in the legacy system (that we want to change):
 
 -----
 
+# Information architecture
+
 ## Taxonomies
 
 The setup bases largely on this major strength of Drupal. 
