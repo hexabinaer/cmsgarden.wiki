@@ -1,6 +1,10 @@
 Thank you for looking :-)
 
-Some words about the information architecture of the **CMS Garden website**:
+Some words about scope and information architecture of the **CMS Garden website**:
+
+## Scope
+
+* 
 
 ## Legacy pain points
 
