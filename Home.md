@@ -150,3 +150,17 @@ Examples:
 * [Membership](https://www.cms-garden.org/en/tagged/download-category/membership) - application form should be integratable
 * [Projects](https://www.cms-garden.org/en/about/projects)
 * [The Award](https://www.cms-garden.org/en/form/award) - including a web form
+
+### Article
+
+Used for official announcements (news, position papers, press releases, calls to action). A field for context filtering those sub-types would be useful in the future. 
+
+### Blog posts
+
+Opiniated articles by CMS Garden members. Similar to articles. Must show author profiles to support the "personal opinion/expertise" character. Context filter: "author's other posts".
+
+Articles and blog posts will appear in a common overview - working title (legacy): "Magazine".
+
+### Testimonials
+
+Platform users as well as external people are invited to give us testimonials about open source, CMS Garden, or a specific CMS.
