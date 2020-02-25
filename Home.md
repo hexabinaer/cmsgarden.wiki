@@ -4,7 +4,12 @@ Some words about scope and information architecture of the **CMS Garden website*
 
 ## Scope
 
-* 
+These are the key messages the website should convey:
+
+* (Marketing) Help decision makers to find appropriate web CMS solutions (and avoid closed-source)
+* (Collaboration) Make CMS workers/communities aware of the opportunities the project is offering (projects, working groups)
+* (Lobbying) Present the association as a connector/touchpoint and multiplier for policy makers and the FOSS CMS communities
+* Member akquisition (people/organizations, not systems)
 
 ## Legacy pain points
 
