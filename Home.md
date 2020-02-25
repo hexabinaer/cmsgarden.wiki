@@ -4,7 +4,7 @@ Some words about scope and information architecture of the **CMS Garden website*
 
 ## Scope
 
-These are the key messages the website should convey:
+These are the key interests the website must support:
 
 * (Marketing) Help decision makers to find appropriate web CMS solutions (and avoid closed-source)
 * (Collaboration) Make CMS workers/communities aware of the opportunities the project is offering (projects, working groups)
