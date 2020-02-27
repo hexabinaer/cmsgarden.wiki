@@ -1,3 +1,1 @@
-Let's have a look at the plan for some major entities:
-
-* [[User profile]]
+Wireframes for some major entities can be found in CMS Garden's cloud.
